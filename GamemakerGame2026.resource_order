@@ -1,0 +1,15 @@
+{
+  "FolderOrderSettings":[
+    {"name":"Object","order":1,"path":"folders/Object.yy",},
+    {"name":"Sprite","order":2,"path":"folders/Sprite.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"Oplatform","order":1,"path":"objects/Oplatform/Oplatform.yy",},
+    {"name":"Oplayer","order":2,"path":"objects/Oplayer/Oplayer.yy",},
+    {"name":"Osolid","order":4,"path":"objects/Osolid/Osolid.yy",},
+    {"name":"Ospike","order":3,"path":"objects/Ospike/Ospike.yy",},
+    {"name":"Splatform","order":1,"path":"sprites/Splatform/Splatform.yy",},
+    {"name":"Splayer","order":2,"path":"sprites/Splayer/Splayer.yy",},
+    {"name":"Sspike","order":3,"path":"sprites/Sspike/Sspike.yy",},
+  ],
+}
